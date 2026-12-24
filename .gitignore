@@ -1,5 +1,13 @@
 # Local Storage File
-db/
+data/
+
+# Hearth personal data and local runtime files
+media/
+backups/
+inventory.json
+*.hearth.log
+*.pid
+.env
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
